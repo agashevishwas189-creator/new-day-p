@@ -9,7 +9,7 @@ resource "aws_instance" "webserver" {
                 yum install httpd -y
                 systemctl start httpd
                 systemctl enable httpd
-                echo "Hello World from $(hostname -f)" > /var/www/html/index.html
+                echo "Hello World from vishwas" > /var/www/html/index.html
                 EOF
                 tags = {
                     Name = "vishwas-webserver"
